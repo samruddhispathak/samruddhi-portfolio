@@ -1,0 +1,17 @@
+/* Minimal reset */
+.App {
+  min-height: 100vh;
+  background-color: hsl(var(--background));
+}
+
+/* Smooth scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Selection color */
+::selection {
+  background-color: hsl(var(--accent));
+  color: hsl(var(--accent-foreground));
+}
+
